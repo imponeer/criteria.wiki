@@ -11,40 +11,10 @@ Trait that adds information for grouping results
 
 | Name | Description |
 |------|-------------|
-|[__call](#groupbytrait__call)|Adds Xoops like calls compatibility|
 |[getGroupBy](#groupbytraitgetgroupby)|Gets group by value|
-|[setGroupBy](#groupbytraitsetgroupby)||
+|[setGroupBy](#groupbytraitsetgroupby)|Sets group by|
 
 
-
-
-### GroupByTrait::__call
-
-**Description**
-
-```php
-public __call (string $name, array $arguments)
-```
-
-Adds Xoops like calls compatibility
-
-
-
-**Parameters**
-
-* `(string) $name`
-: Function name
-* `(array) $arguments`
-: Arguments array
-
-**Return Values**
-
-`\GroupByTrait|string`
-
-
-
-
-<hr />
 
 
 ### GroupByTrait::getGroupBy
@@ -78,20 +48,22 @@ Gets group by value
 **Description**
 
 ```php
- setGroupBy (void)
+public setGroupBy (string $group)
 ```
 
-
+Sets group by
 
 
 
 **Parameters**
 
-`This function has no parameters.`
+* `(string) $group`
 
 **Return Values**
 
-`void`
+`self`
+
+
 
 
 <hr />

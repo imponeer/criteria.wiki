@@ -21,7 +21,6 @@ Imponeer\Database\Criteria\CriteriaElement
 
 | Name | Description |
 |------|-------------|
-|__call|Adds Xoops like calls compatibility|
 |__construct|OrderByTrait constructor.|
 |getBindData|Gets data for rendered query for binding|
 |getGroupBy|Gets group by value|
@@ -31,7 +30,7 @@ Imponeer\Database\Criteria\CriteriaElement
 |getStart|Gets from what record number to return results (counting starts from 0)|
 |render|Render the criteria string|
 |renderWhere|Renders as 'where' SQL string|
-| [setGroupBy](https://secure.php.net/manual/en/imponeer\database\criteria\criteriaelement.setgroupby.php) | - |
+|setGroupBy|Sets group by|
 |setLimit|Sets how many results to return|
 |setOrder|Sets Order|
 |setSort|Sets sort field|

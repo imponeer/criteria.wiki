@@ -11,7 +11,6 @@ Defines base criteria element
 
 | Name | Description |
 |------|-------------|
-|[__call](#criteriaelement__call)|Adds Xoops like calls compatibility|
 |[__construct](#criteriaelement__construct)|OrderByTrait constructor.|
 |[getBindData](#criteriaelementgetbinddata)|Gets data for rendered query for binding|
 |[getGroupBy](#criteriaelementgetgroupby)|Gets group by value|
@@ -21,42 +20,13 @@ Defines base criteria element
 |[getStart](#criteriaelementgetstart)|Gets from what record number to return results (counting starts from 0)|
 |[render](#criteriaelementrender)|Render the criteria string|
 |[renderWhere](#criteriaelementrenderwhere)|Renders as 'where' SQL string|
-|[setGroupBy](#criteriaelementsetgroupby)||
+|[setGroupBy](#criteriaelementsetgroupby)|Sets group by|
 |[setLimit](#criteriaelementsetlimit)|Sets how many results to return|
 |[setOrder](#criteriaelementsetorder)|Sets Order|
 |[setSort](#criteriaelementsetsort)|Sets sort field|
 |[setStart](#criteriaelementsetstart)|Sets from what record number to return results (counting starts from 0)|
 
 
-
-
-### CriteriaElement::__call
-
-**Description**
-
-```php
-public __call (string $name, array $arguments)
-```
-
-Adds Xoops like calls compatibility
-
-
-
-**Parameters**
-
-* `(string) $name`
-: Function name
-* `(array) $arguments`
-: Arguments array
-
-**Return Values**
-
-`\GroupByTrait|string`
-
-
-
-
-<hr />
 
 
 ### CriteriaElement::__construct
@@ -298,20 +268,22 @@ Renders as 'where' SQL string
 **Description**
 
 ```php
- setGroupBy (void)
+public setGroupBy (string $group)
 ```
 
-
+Sets group by
 
 
 
 **Parameters**
 
-`This function has no parameters.`
+* `(string) $group`
 
 **Return Values**
 
-`void`
+`self`
+
+
 
 
 <hr />
