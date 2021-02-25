@@ -12,6 +12,12 @@ Defines base criteria element
 | Name | Description |
 |------|-------------|
 |[__construct](#criteriaelement__construct)|OrderByTrait constructor.|
+|[__get](#criteriaelement__get)|For compatibility. Probably will be removed in feature
+Gets variable value|
+|[__isset](#criteriaelement__isset)|For compatibility. Probably will be removed in feature
+Checks if variable value is set|
+|[__set](#criteriaelement__set)|For compatibility. Probably will be removed in feature
+Sets variable|
 |[getBindData](#criteriaelementgetbinddata)|Gets data for rendered query for binding|
 |[getGroupBy](#criteriaelementgetgroupby)|Gets group by value|
 |[getLimit](#criteriaelementgetlimit)|Gets how many results to return|
@@ -48,6 +54,92 @@ OrderByTrait constructor.
 **Return Values**
 
 `void`
+
+
+<hr />
+
+
+### CriteriaElement::__get
+
+**Description**
+
+```php
+public __get (string $name)
+```
+
+For compatibility. Probably will be removed in feature
+Gets variable value
+
+
+
+**Parameters**
+
+* `(string) $name`
+: Variable name
+
+**Return Values**
+
+`mixed`
+
+
+
+
+<hr />
+
+
+### CriteriaElement::__isset
+
+**Description**
+
+```php
+public __isset (string $name)
+```
+
+For compatibility. Probably will be removed in feature
+Checks if variable value is set
+
+
+
+**Parameters**
+
+* `(string) $name`
+: Variable name
+
+**Return Values**
+
+`mixed`
+
+
+
+
+<hr />
+
+
+### CriteriaElement::__set
+
+**Description**
+
+```php
+public __set (string $name, mixed $value)
+```
+
+For compatibility. Probably will be removed in feature
+Sets variable
+
+
+
+**Parameters**
+
+* `(string) $name`
+: Variable name
+* `(mixed) $value`
+: Variable value
+
+**Return Values**
+
+`mixed`
+
+
 
 
 <hr />

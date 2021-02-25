@@ -19,6 +19,12 @@ Imponeer\Database\Criteria\CriteriaElement
 | Name | Description |
 |------|-------------|
 |__construct|OrderByTrait constructor.|
+|__get|For compatibility. Probably will be removed in feature
+Gets variable value|
+|__isset|For compatibility. Probably will be removed in feature
+Checks if variable value is set|
+|__set|For compatibility. Probably will be removed in feature
+Sets variable|
 |getBindData|Gets data for rendered query for binding|
 |getGroupBy|Gets group by value|
 |getLimit|Gets how many results to return|
