@@ -1,5 +1,4 @@
-##### Notice: Wiki was automatic generated from project sources as project API documentation. Do not edit manually!
-# Imponeer\Database\Criteria\Enum\Order
+##### Notice: Wiki was automatic generated from project sources as project API documentation. Do not edit manually!# Imponeer\Database\Criteria\Enum\Order
 
 Defines how to order results
 
