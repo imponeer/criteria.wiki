@@ -11,12 +11,9 @@ Defines base criteria element
 | Name | Description |
 |------|-------------|
 |[__construct](#criteriaelement__construct)|OrderByTrait constructor.|
-|[__get](#criteriaelement__get)|For compatibility. Probably will be removed in feature
-Gets variable value|
-|[__isset](#criteriaelement__isset)|For compatibility. Probably will be removed in feature
-Checks if variable value is set|
-|[__set](#criteriaelement__set)|For compatibility. Probably will be removed in feature
-Sets variable|
+|[__get](#criteriaelement__get)|For compatibility. Probably will be removed in feature Gets variable value|
+|[__isset](#criteriaelement__isset)|For compatibility. Probably will be removed in feature Checks if variable value is set|
+|[__set](#criteriaelement__set)|For compatibility. Probably will be removed in feature Sets variable|
 |[getBindData](#criteriaelementgetbinddata)|Gets data for rendered query for binding|
 |[getGroupBy](#criteriaelementgetgroupby)|Gets group by value|
 |[getLimit](#criteriaelementgetlimit)|Gets how many results to return|
@@ -66,8 +63,7 @@ OrderByTrait constructor.
 public __get (string $name)
 ```
 
-For compatibility. Probably will be removed in feature
-Gets variable value
+For compatibility. Probably will be removed in feature Gets variable value
 
 
 
@@ -94,8 +90,7 @@ Gets variable value
 public __isset (string $name)
 ```
 
-For compatibility. Probably will be removed in feature
-Checks if variable value is set
+For compatibility. Probably will be removed in feature Checks if variable value is set
 
 
 
@@ -122,8 +117,7 @@ Checks if variable value is set
 public __set (string $name, mixed $value)
 ```
 
-For compatibility. Probably will be removed in feature
-Sets variable
+For compatibility. Probably will be removed in feature Sets variable
 
 
 
